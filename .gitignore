@@ -1,0 +1,14 @@
+# Secrets et identifiants : jamais dans Git
+.env
+*.env
+!.env.example
+
+# Fichiers générés
+k8s/.generated/
+*.tar
+
+# Système et dépendances
+.DS_Store
+node_modules/
+target/
+__pycache__/
